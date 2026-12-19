@@ -4189,7 +4189,6 @@ Every game below has a patch bundled with [PCSX2](https://pcsx2.net), so options
 |SLUS-20958|Tom Clancy's Splinter Cell 2: Pandora Tomorrow * NTSC-U * *|[0277247B](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-20958_0277247B.pnach)|Combine with 'Widescreen 16:9'<br />Combine with 'Widescreen 16:9'<br />Might need EE overclocking to be stable (130%).|
 |SLUS-20958|Tom Clancy's Splinter Cell 2: Pandora Tomorrow * NTSC-U * *|[AEE8FDC4](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-20958_AEE8FDC4.pnach)|Combine with 'Widescreen 16:9'<br />Combine with 'Widescreen 16:9'<br />Might need EE overclocking to be stable (130%).|
 |SLES-53007|Tom Clancy's Splinter Cell 3: Chaos Theory * * PAL-M5 *|[4C4D7072](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLES-53007_4C4D7072.pnach)|Solo/Coop mode widescreen hack.<br />Solo/Coop mode widescreen hack.<br />Solo/Coop mode widescreen hack.|
-|SLUS-21137|Tom Clancy's Splinter Cell 3: Chaos Theory * NTSC-U * *|[503F67FE](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21137_503F67FE.pnach)||
 |SLUS-21137|Tom Clancy's Splinter Cell 3: Chaos Theory * NTSC-U * *|[CFE85175](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21137_CFE85175.pnach)||
 |SLUS-21137|Tom Clancy's Splinter Cell 3: Chaos Theory * NTSC-U * *|[EB61A764](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21137_EB61A764.pnach)||
 |SLES-53826|Tom Clancy's Splinter Cell 4: Double Agent * * PAL-M5 *|[ABE3FDEA](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLES-53826_ABE3FDEA.pnach)|Solo/Coop mode widescreen hack.<br />Solo/Coop mode widescreen hack.<br />Solo/Coop mode widescreen hack.|
@@ -4713,6 +4712,7 @@ Every game below has a patch bundled with [PCSX2](https://pcsx2.net), so options
 |SLUS-20963||[0779FBDB](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-20963_0779FBDB.pnach)|Final Fantasy XII (SLUS-20963)|
 |SLUS-20979||[E2984005](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-20979_E2984005.pnach)|Suikoden IV (SLUS-20979)|
 |SLUS-21090||[190DF20A](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21090_190DF20A.pnach)||
+|SLUS-21137||[503F67FE](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21137_503F67FE.pnach)||
 |SLUS-21221||[C0AC5781](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21221_C0AC5781.pnach)|Magna Carta - Tears of Blood - Widescreen Hack (16:9) (NTSC-U)<br />Attempts to disable interlaced offset rendering.<br />Unlocked at 60 FPS. Might need enable EE Overclock to be stable.|
 |SLUS-21245||[1CC39DBD](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21245_1CC39DBD.pnach)|Suikoden Tactics (SLUS-21245)|
 |SLUS-21258||[89E303FC](https://raw.githubusercontent.com/PCSX2/pcsx2_patches/main/patches/SLUS-21258_89E303FC.pnach)|.Hack//G.U Undub - Widescreen Hack (16:9) (NTSC-U) (cloudalmasai)|
